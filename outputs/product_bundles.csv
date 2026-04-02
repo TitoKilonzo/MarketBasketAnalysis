@@ -1,0 +1,11 @@
+bundle,items_count,lift,confidence,support,bundle_score,recommendation
+Detergent + Toilet Paper,2,3.076,0.252,0.0187,1.987,✅ Strong association — Good for combo promotion
+Chips + Soda,2,2.859,0.259,0.0233,1.974,✅ Strong association — Good for combo promotion
+Bread + Ketchup,2,2.584,0.243,0.0227,1.818,✅ Strong association — Good for combo promotion
+Chips + Frozen Pizza,2,2.709,0.246,0.0187,1.802,✅ Strong association — Good for combo promotion
+Chips + Hot Sauce,2,2.662,0.241,0.0187,1.777,✅ Strong association — Good for combo promotion
+Shampoo + Toothpaste,2,2.765,0.216,0.0147,1.741,✅ Strong association — Good for combo promotion
+Frozen Pizza + Soda,2,2.534,0.228,0.0173,1.682,✅ Strong association — Good for combo promotion
+Cheese + Whole Milk,2,2.321,0.266,0.022,1.68,✅ Strong association — Good for combo promotion
+Coffee + Whole Milk,2,2.15,0.246,0.0233,1.615,✅ Strong association — Good for combo promotion
+Bread + Butter,2,2.252,0.212,0.0193,1.576,✅ Strong association — Good for combo promotion

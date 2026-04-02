@@ -1,0 +1,11 @@
+product_A,product_B,support,confidence,lift,layout_tip
+Soda,Chips,0.0233,0.259,2.859,🔀 Consider cross-aisle placement
+Chips,Soda,0.0233,0.257,2.859,🔀 Consider cross-aisle placement
+Coffee,Whole Milk,0.0233,0.246,2.15,🔀 Consider cross-aisle placement
+Whole Milk,Coffee,0.0233,0.203,2.15,🔀 Consider cross-aisle placement
+Ketchup,Bread,0.0227,0.243,2.584,🔀 Consider cross-aisle placement
+Bread,Ketchup,0.0227,0.241,2.584,🔀 Consider cross-aisle placement
+Cheese,Whole Milk,0.022,0.266,2.321,🔀 Consider cross-aisle placement
+Whole Milk,Cheese,0.022,0.192,2.321,🔀 Consider cross-aisle placement
+Bread,Whole Milk,0.0213,0.227,1.979,🔀 Consider cross-aisle placement
+Whole Milk,Bread,0.0213,0.186,1.979,🔀 Consider cross-aisle placement

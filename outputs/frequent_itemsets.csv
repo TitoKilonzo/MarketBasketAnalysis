@@ -1,0 +1,82 @@
+support,itemsets,length
+0.11466666666666667,frozenset({'Whole Milk'}),1
+0.09466666666666666,frozenset({'Coffee'}),1
+0.094,frozenset({'Bread'}),1
+0.09333333333333334,frozenset({'Ketchup'}),1
+0.09133333333333334,frozenset({'Butter'}),1
+0.09066666666666667,frozenset({'Chips'}),1
+0.09,frozenset({'Soda'}),1
+0.08866666666666667,frozenset({'Olive Oil'}),1
+0.08866666666666667,frozenset({'Apples'}),1
+0.088,frozenset({'Croissants'}),1
+0.08333333333333333,frozenset({'Dish Soap'}),1
+0.08266666666666667,frozenset({'Cheese'}),1
+0.08266666666666667,frozenset({'Ice Cream'}),1
+0.082,frozenset({'Toilet Paper'}),1
+0.08,frozenset({'Bananas'}),1
+0.08,frozenset({'Soap Bar'}),1
+0.07933333333333334,frozenset({'Yogurt'}),1
+0.07933333333333334,frozenset({'Bagels'}),1
+0.078,frozenset({'Toothpaste'}),1
+0.07733333333333334,frozenset({'Hot Sauce'}),1
+0.07733333333333334,frozenset({'Muffins'}),1
+0.07666666666666666,frozenset({'Popcorn'}),1
+0.076,frozenset({'Onions'}),1
+0.076,frozenset({'Tomatoes'}),1
+0.076,frozenset({'Frozen Pizza'}),1
+0.076,frozenset({'Deodorant'}),1
+0.07533333333333334,frozenset({'Bacon'}),1
+0.07466666666666667,frozenset({'Sausages'}),1
+0.07466666666666667,frozenset({'Mustard'}),1
+0.074,frozenset({'Detergent'}),1
+0.07333333333333333,frozenset({'Orange Juice'}),1
+0.07333333333333333,frozenset({'Sponges'}),1
+0.07333333333333333,frozenset({'Nuts'}),1
+0.07266666666666667,frozenset({'Lettuce'}),1
+0.07,frozenset({'Mayonnaise'}),1
+0.06933333333333333,frozenset({'Rolls'}),1
+0.06866666666666667,frozenset({'Chocolate'}),1
+0.068,frozenset({'Shampoo'}),1
+0.068,frozenset({'Frozen Fries'}),1
+0.06666666666666667,frozenset({'Tea'}),1
+0.066,frozenset({'Chicken Breast'}),1
+0.06333333333333334,frozenset({'Cream'}),1
+0.06333333333333334,frozenset({'Tuna'}),1
+0.06266666666666666,frozenset({'Frozen Peas'}),1
+0.062,frozenset({'Sparkling Water'}),1
+0.06066666666666667,frozenset({'Crackers'}),1
+0.05533333333333333,frozenset({'Ground Beef'}),1
+0.023333333333333334,"frozenset({'Soda', 'Chips'})",2
+0.023333333333333334,"frozenset({'Coffee', 'Whole Milk'})",2
+0.02266666666666667,"frozenset({'Bread', 'Ketchup'})",2
+0.022,"frozenset({'Cheese', 'Whole Milk'})",2
+0.021333333333333333,"frozenset({'Bread', 'Whole Milk'})",2
+0.019333333333333334,"frozenset({'Butter', 'Bread'})",2
+0.019333333333333334,"frozenset({'Butter', 'Whole Milk'})",2
+0.018666666666666668,"frozenset({'Frozen Pizza', 'Chips'})",2
+0.018666666666666668,"frozenset({'Toilet Paper', 'Detergent'})",2
+0.018666666666666668,"frozenset({'Hot Sauce', 'Chips'})",2
+0.017333333333333333,"frozenset({'Frozen Pizza', 'Soda'})",2
+0.017333333333333333,"frozenset({'Cheese', 'Bread'})",2
+0.016666666666666666,"frozenset({'Bananas', 'Apples'})",2
+0.016,"frozenset({'Coffee', 'Croissants'})",2
+0.016,"frozenset({'Popcorn', 'Chips'})",2
+0.016,"frozenset({'Bananas', 'Whole Milk'})",2
+0.016,"frozenset({'Bacon', 'Bread'})",2
+0.014666666666666666,"frozenset({'Toothpaste', 'Shampoo'})",2
+0.014,"frozenset({'Yogurt', 'Bananas'})",2
+0.013333333333333334,"frozenset({'Dish Soap', 'Toilet Paper'})",2
+0.013333333333333334,"frozenset({'Chicken Breast', 'Olive Oil'})",2
+0.013333333333333334,"frozenset({'Detergent', 'Sponges'})",2
+0.013333333333333334,"frozenset({'Coffee', 'Bacon'})",2
+0.013333333333333334,"frozenset({'Butter', 'Cheese'})",2
+0.012666666666666666,"frozenset({'Croissants', 'Whole Milk'})",2
+0.012666666666666666,"frozenset({'Cheese', 'Ketchup'})",2
+0.012666666666666666,"frozenset({'Dish Soap', 'Sponges'})",2
+0.012666666666666666,"frozenset({'Yogurt', 'Whole Milk'})",2
+0.012666666666666666,"frozenset({'Deodorant', 'Shampoo'})",2
+0.012,"frozenset({'Mustard', 'Bagels'})",2
+0.012,"frozenset({'Olive Oil', 'Ketchup'})",2
+0.012,"frozenset({'Soap Bar', 'Shampoo'})",2
+0.012,"frozenset({'Dish Soap', 'Detergent'})",2
+0.012,"frozenset({'Onions', 'Chicken Breast'})",2
